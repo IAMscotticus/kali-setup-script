@@ -18,11 +18,11 @@ chmod +x kerbrute_linux_amd64
 
 gem install evil-winrm
 apt install pipx -y
+pipx ensurepath
 pipx install git+https://github.com/login-securite/DonPAPI.git
 apt install bettercap -y
 pipx install impacket
 pipx install git+https://github.com/Pennyw0rth/NetExec
-pipx ensurepath
 
 cd /opt
 git clone https://github.com/dirkjanm/PKINITtools.git
