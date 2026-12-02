@@ -78,5 +78,4 @@ export PATH=$PATH:/root/go/bin
 go install github.com/sensepost/gowitness@latest
 
 #Setup some folders
-mkdir /root/shared
 mkdir /root/shared/pcredz
